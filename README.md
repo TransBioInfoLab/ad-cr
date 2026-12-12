@@ -40,8 +40,8 @@ Cognitive reserve (CR) refers to differences in the adaptability of cognitive pr
 
 ### 3. Summary Statistics for CR-associated DNAm 
 
-[linke to the file](https://www.dropbox.com/scl/fi/m24yjftognksoy915o8zt/dnam_pTau_intxn_summary_stats.csv?rlkey=i3ztikgs5xqijso3yz98y6qpt&dl=0)
-
+[linke to the file](https://www.dropbox.com/scl/fi/6nv9v4rroj5405vjq5zu8/dnam_pTau_intxn_summary_stats.csv?rlkey=w03aym068hci86i3iyx931xgq&dl=0)
+[README](https://www.dropbox.com/scl/fi/27x1mftzmsxx9dk7234qf/README_dnam_pTau_intxn_response.docx?rlkey=fgi92dmkoq4xvhbyo54ba1sga&dl=0)
 ### 4. Integrative analyses (pathway analysis, eQTm, brain-blood DNAm correlations)  
 
 | File                 | Link |
